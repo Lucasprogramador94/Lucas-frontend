@@ -1,0 +1,60 @@
+p {
+    color:black
+}
+h1 {
+    color:blue;
+    font-size: xx-larger;
+    font-family:fantasy;
+    font-weight: 900;
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+    border: 2px dotted blue;
+
+}
+
+h4{
+    color:blue
+}
+body{
+    background-color: rgb(247, 235, 209);
+}
+h3{
+    color:black;
+    border: 3px dotted black;
+}
+
+.tituloPrincipal {
+    color:blue;
+    font-size: 50px;
+    font-family:fantasy;
+    font-weight: 900;
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+    border: 2px dotted blue;
+
+}
+
+.sublinhado {
+    text-decoration-line: underline;
+
+}
+
+h4.borda {
+border: 2px dotted;
+}
+
+#aula1 {
+    color:red;
+    font-family:fantasy;
+
+
+}
+
+li.sublinhado {
+    text-decoration: wavy underline red;
+}
+
